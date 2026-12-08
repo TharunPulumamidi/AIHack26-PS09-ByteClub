@@ -1,8 +1,14 @@
 # Engine Pulse — PS-09
 
 **Team:** ByteClub  
-**Team lead:** [Name, roll number, college]  
-**Team members:** [Names, roll numbers, colleges]
+**Team lead:** [D krishna koushik, 25ATA05286, GPCET]  
+**Team members:** [P Tharun Kumar, 25ATA05415, GPCET]
+[B.Syam Kumar , 25ATA05404, GPCET]
+[S.Jagadish, 25ATA05050, GPCET]
+[G.Mouna varshini, 25ATA05004, GPCET]
+[P Venkata Jahnavi, 25ATA05214, GPCET]
+[Ilaiya sree, 26ATA05l26, GPCET]
+[Afifa , 25ATA05052, GPCET]
 
 Engine Pulse uses simulated aircraft engine sensor data to estimate how many
 operating cycles each engine has left. The dashboard ranks engines for inspection
